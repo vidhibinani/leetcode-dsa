@@ -44,6 +44,7 @@ My DSA journey, solving leetcode questions.
 | [0904-fruit-into-baskets](https://github.com/vidhibinani/leetcode-dsa/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vidhibinani/leetcode-dsa/tree/master/0918-maximum-sum-circular-subarray) |
 | [0962-maximum-width-ramp](https://github.com/vidhibinani/leetcode-dsa/tree/master/0962-maximum-width-ramp) |
+| [1046-last-stone-weight](https://github.com/vidhibinani/leetcode-dsa/tree/master/1046-last-stone-weight) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vidhibinani/leetcode-dsa/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/vidhibinani/leetcode-dsa/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/vidhibinani/leetcode-dsa/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -380,6 +381,7 @@ My DSA journey, solving leetcode questions.
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
+| [1046-last-stone-weight](https://github.com/vidhibinani/leetcode-dsa/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
