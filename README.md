@@ -36,6 +36,7 @@ My DSA journey, solving leetcode questions.
 | [0215-kth-largest-element-in-an-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/vidhibinani/leetcode-dsa/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/vidhibinani/leetcode-dsa/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/vidhibinani/leetcode-dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vidhibinani/leetcode-dsa/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/vidhibinani/leetcode-dsa/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -76,6 +77,7 @@ My DSA journey, solving leetcode questions.
 | [0215-kth-largest-element-in-an-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/vidhibinani/leetcode-dsa/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/vidhibinani/leetcode-dsa/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/vidhibinani/leetcode-dsa/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0853-car-fleet](https://github.com/vidhibinani/leetcode-dsa/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/vidhibinani/leetcode-dsa/tree/master/0881-boats-to-save-people) |
@@ -151,6 +153,7 @@ My DSA journey, solving leetcode questions.
 | [0242-valid-anagram](https://github.com/vidhibinani/leetcode-dsa/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/vidhibinani/leetcode-dsa/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/vidhibinani/leetcode-dsa/tree/master/0290-word-pattern) |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/vidhibinani/leetcode-dsa/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/vidhibinani/leetcode-dsa/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/vidhibinani/leetcode-dsa/tree/master/0567-permutation-in-string) |
@@ -198,11 +201,13 @@ My DSA journey, solving leetcode questions.
 | [0053-maximum-subarray](https://github.com/vidhibinani/leetcode-dsa/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/vidhibinani/leetcode-dsa/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/vidhibinani/leetcode-dsa/tree/master/0918-maximum-sum-circular-subarray) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vidhibinani/leetcode-dsa/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/vidhibinani/leetcode-dsa/tree/master/0383-ransom-note) |
 | [3713-longest-balanced-substring-i](https://github.com/vidhibinani/leetcode-dsa/tree/master/3713-longest-balanced-substring-i) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -381,9 +386,15 @@ My DSA journey, solving leetcode questions.
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [1046-last-stone-weight](https://github.com/vidhibinani/leetcode-dsa/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
