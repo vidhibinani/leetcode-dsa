@@ -54,6 +54,7 @@ My DSA journey, solving leetcode questions.
 | [1679-max-number-of-k-sum-pairs](https://github.com/vidhibinani/leetcode-dsa/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/vidhibinani/leetcode-dsa/tree/master/1732-find-the-highest-altitude) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/vidhibinani/leetcode-dsa/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2963-count-the-number-of-good-partitions](https://github.com/vidhibinani/leetcode-dsa/tree/master/2963-count-the-number-of-good-partitions) |
 | [2965-find-missing-and-repeated-values](https://github.com/vidhibinani/leetcode-dsa/tree/master/2965-find-missing-and-repeated-values) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vidhibinani/leetcode-dsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -396,6 +397,7 @@ My DSA journey, solving leetcode questions.
 | [0451-sort-characters-by-frequency](https://github.com/vidhibinani/leetcode-dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/vidhibinani/leetcode-dsa/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/vidhibinani/leetcode-dsa/tree/master/1046-last-stone-weight) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/vidhibinani/leetcode-dsa/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Quickselect
 |  |
 | ------- |
@@ -406,4 +408,8 @@ My DSA journey, solving leetcode questions.
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/vidhibinani/leetcode-dsa/tree/master/0451-sort-characters-by-frequency) |
+## Simulation
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/vidhibinani/leetcode-dsa/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
