@@ -37,6 +37,7 @@ My DSA journey, solving leetcode questions.
 | [0219-contains-duplicate-ii](https://github.com/vidhibinani/leetcode-dsa/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/vidhibinani/leetcode-dsa/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
+| [0506-relative-ranks](https://github.com/vidhibinani/leetcode-dsa/tree/master/0506-relative-ranks) |
 | [0643-maximum-average-subarray-i](https://github.com/vidhibinani/leetcode-dsa/tree/master/0643-maximum-average-subarray-i) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vidhibinani/leetcode-dsa/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/vidhibinani/leetcode-dsa/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -79,6 +80,7 @@ My DSA journey, solving leetcode questions.
 | [0268-missing-number](https://github.com/vidhibinani/leetcode-dsa/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/vidhibinani/leetcode-dsa/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/vidhibinani/leetcode-dsa/tree/master/0506-relative-ranks) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/vidhibinani/leetcode-dsa/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0853-car-fleet](https://github.com/vidhibinani/leetcode-dsa/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/vidhibinani/leetcode-dsa/tree/master/0881-boats-to-save-people) |
@@ -392,6 +394,7 @@ My DSA journey, solving leetcode questions.
 | [0215-kth-largest-element-in-an-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/vidhibinani/leetcode-dsa/tree/master/0451-sort-characters-by-frequency) |
+| [0506-relative-ranks](https://github.com/vidhibinani/leetcode-dsa/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/vidhibinani/leetcode-dsa/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
