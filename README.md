@@ -39,6 +39,7 @@ My DSA journey, solving leetcode questions.
 | [0347-top-k-frequent-elements](https://github.com/vidhibinani/leetcode-dsa/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/vidhibinani/leetcode-dsa/tree/master/0506-relative-ranks) |
 | [0643-maximum-average-subarray-i](https://github.com/vidhibinani/leetcode-dsa/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/vidhibinani/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vidhibinani/leetcode-dsa/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/vidhibinani/leetcode-dsa/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0853-car-fleet](https://github.com/vidhibinani/leetcode-dsa/tree/master/0853-car-fleet) |
@@ -66,6 +67,7 @@ My DSA journey, solving leetcode questions.
 | [0143-reorder-list](https://github.com/vidhibinani/leetcode-dsa/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/vidhibinani/leetcode-dsa/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/vidhibinani/leetcode-dsa/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/vidhibinani/leetcode-dsa/tree/master/0682-baseball-game) |
 | [0853-car-fleet](https://github.com/vidhibinani/leetcode-dsa/tree/master/0853-car-fleet) |
 | [0962-maximum-width-ramp](https://github.com/vidhibinani/leetcode-dsa/tree/master/0962-maximum-width-ramp) |
 ## Sorting
@@ -413,5 +415,6 @@ My DSA journey, solving leetcode questions.
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/vidhibinani/leetcode-dsa/tree/master/0682-baseball-game) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/vidhibinani/leetcode-dsa/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
