@@ -335,6 +335,7 @@ My DSA journey, solving leetcode questions.
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/vidhibinani/leetcode-dsa/tree/master/0155-min-stack) |
+| [0933-number-of-recent-calls](https://github.com/vidhibinani/leetcode-dsa/tree/master/0933-number-of-recent-calls) |
 ## Union-Find
 |  |
 | ------- |
@@ -353,6 +354,7 @@ My DSA journey, solving leetcode questions.
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/vidhibinani/leetcode-dsa/tree/master/0918-maximum-sum-circular-subarray) |
+| [0933-number-of-recent-calls](https://github.com/vidhibinani/leetcode-dsa/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -422,4 +424,8 @@ My DSA journey, solving leetcode questions.
 | ------- |
 | [0682-baseball-game](https://github.com/vidhibinani/leetcode-dsa/tree/master/0682-baseball-game) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/vidhibinani/leetcode-dsa/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/vidhibinani/leetcode-dsa/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
