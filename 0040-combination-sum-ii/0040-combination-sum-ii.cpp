@@ -5,7 +5,7 @@ void solve(int i , vector<int>&candidates, int target , vector<int>& temp, vecto
     ans.push_back(temp);
     return;
 }
-if(i >= candidates.size() || target < 0){
+if(i == candidates.size() || target < 0){
     return;
 }
 
