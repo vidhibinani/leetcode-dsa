@@ -16,6 +16,7 @@ My DSA journey, solving leetcode questions.
 | [0033-search-in-rotated-sorted-array](https://github.com/vidhibinani/leetcode-dsa/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/vidhibinani/leetcode-dsa/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/vidhibinani/leetcode-dsa/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/vidhibinani/leetcode-dsa/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/vidhibinani/leetcode-dsa/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/vidhibinani/leetcode-dsa/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/vidhibinani/leetcode-dsa/tree/master/0053-maximum-subarray) |
@@ -434,4 +435,5 @@ My DSA journey, solving leetcode questions.
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/vidhibinani/leetcode-dsa/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/vidhibinani/leetcode-dsa/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
