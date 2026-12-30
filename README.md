@@ -117,6 +117,7 @@ My DSA journey, solving leetcode questions.
 | [0020-valid-parentheses](https://github.com/vidhibinani/leetcode-dsa/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/vidhibinani/leetcode-dsa/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/vidhibinani/leetcode-dsa/tree/master/0071-simplify-path) |
+| [0093-restore-ip-addresses](https://github.com/vidhibinani/leetcode-dsa/tree/master/0093-restore-ip-addresses) |
 | [0151-reverse-words-in-a-string](https://github.com/vidhibinani/leetcode-dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/vidhibinani/leetcode-dsa/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/vidhibinani/leetcode-dsa/tree/master/0242-valid-anagram) |
@@ -447,4 +448,5 @@ My DSA journey, solving leetcode questions.
 | [0047-permutations-ii](https://github.com/vidhibinani/leetcode-dsa/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/vidhibinani/leetcode-dsa/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/vidhibinani/leetcode-dsa/tree/master/0090-subsets-ii) |
+| [0093-restore-ip-addresses](https://github.com/vidhibinani/leetcode-dsa/tree/master/0093-restore-ip-addresses) |
 <!---LeetCode Topics End-->
