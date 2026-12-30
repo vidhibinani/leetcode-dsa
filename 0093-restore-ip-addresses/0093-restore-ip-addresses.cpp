@@ -4,7 +4,6 @@ void solve(int i , string &s, string &temp, vector<string>&ans, int parts){
     if (parts ==4 && i==s.size()){
         temp.pop_back();
         ans.push_back(temp);
-        temp.push_back('.');
         return;
     }
     if(parts == 4 || i == s.size()){
